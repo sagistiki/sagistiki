@@ -1,91 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="daviki da coder creative software studio">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="daviki da coder creative software studio">
   <defs>
-    <radialGradient id="gAmber" cx="18%" cy="18%" r="55%">
-      <stop offset="0%" stop-color="#E49B54" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#E49B54" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="gIndigo" cx="84%" cy="34%" r="48%">
-      <stop offset="0%" stop-color="#6F7BF7" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#6F7BF7" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="gCoral" cx="76%" cy="88%" r="42%">
-      <stop offset="0%" stop-color="#F06449" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#F06449" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E49B54"/>
-      <stop offset="50%" stop-color="#F06449"/>
-      <stop offset="100%" stop-color="#6F7BF7"/>
+    <linearGradient id="skyBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14101b"/>
+      <stop offset="58%" stop-color="#352f48"/>
+      <stop offset="100%" stop-color="#14101b"/>
     </linearGradient>
-    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#49C6E5" stop-opacity="0.9"/>
-      <stop offset="55%" stop-color="#6F7BF7" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#E49B54" stop-opacity="0.9"/>
+    <radialGradient id="glowBlue" cx="14%" cy="16%" r="58%">
+      <stop offset="0%" stop-color="#627da2" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#627da2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRose" cx="76%" cy="30%" r="52%">
+      <stop offset="0%" stop-color="#ca7e8b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ca7e8b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPeach" cx="92%" cy="86%" r="54%">
+      <stop offset="0%" stop-color="#ecb182" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#ecb182" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="horizon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#627da2" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#627da2" stop-opacity="0.7"/>
+      <stop offset="68%" stop-color="#ca7e8b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ecb182" stop-opacity="0.9"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#181B24" stroke-width="1"/>
-    </pattern>
-    <clipPath id="cardClip">
-      <rect x="2" y="2" width="1196" height="316" rx="22"/>
+    <clipPath id="frameClip">
+      <rect x="1.5" y="1.5" width="1197" height="257" rx="20"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <rect x="0" y="0" width="1200" height="320" fill="#0C0D11"/>
-    <rect x="0" y="0" width="1200" height="320" fill="url(#grid)"/>
-    <rect x="0" y="0" width="1200" height="320" fill="url(#gAmber)"/>
-    <rect x="0" y="0" width="1200" height="320" fill="url(#gIndigo)"/>
-    <rect x="0" y="0" width="1200" height="320" fill="url(#gCoral)"/>
+  <g clip-path="url(#frameClip)">
+    <rect width="1200" height="260" fill="url(#skyBase)"/>
+    <rect width="1200" height="260" fill="url(#glowBlue)"/>
+    <rect width="1200" height="260" fill="url(#glowRose)"/>
+    <rect width="1200" height="260" fill="url(#glowPeach)"/>
 
-    <!-- Studio badge pill -->
-    <rect x="56" y="42" width="234" height="28" rx="14" fill="#171821" stroke="#2B2E3C" stroke-width="1"/>
-    <circle cx="74" cy="56" r="4" fill="#F06449"/>
-    <text x="88" y="60" fill="#A8A59E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.6">CREATIVE SOFTWARE STUDIO</text>
+    <!-- Minimalist sunset horizon curves -->
+    <path d="M 640 260 C 780 180, 960 148, 1200 162" fill="none" stroke="url(#horizon)" stroke-width="1.2" opacity="0.55"/>
+    <path d="M 730 260 C 860 202, 1020 182, 1200 196" fill="none" stroke="url(#horizon)" stroke-width="1" opacity="0.32"/>
+
+    <!-- Subtle top label -->
+    <text x="64" y="62" fill="#9e8ea4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" letter-spacing="2.4">CREATIVE SOFTWARE STUDIO</text>
 
     <!-- Main wordmark -->
-    <text x="56" y="140" fill="#F5F2EB" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="60" font-weight="750" letter-spacing="-1.6">daviki da coder</text>
+    <text x="62" y="138" fill="#f7f1ec" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.8">daviki da coder</text>
 
-    <!-- Studio manifesto (zero dashes) -->
-    <text x="56" y="186" fill="#A8A59E" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400">Native macOS instruments, code synths, live club visuals,</text>
-    <text x="56" y="213" fill="#A8A59E" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400">and open playgrounds where AI agents actually do things.</text>
+    <!-- Clean one-line statement -->
+    <text x="64" y="182" fill="#c3b5c4" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Native macOS instruments, code synths, live visuals, and AI playgrounds.</text>
 
-    <!-- Bottom metadata bar -->
-    <line x1="56" y1="252" x2="720" y2="252" stroke="#242733" stroke-width="1"/>
-    <text x="56" y="280" fill="#6B6B76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="1.3">RUST  ·  METAL  ·  PYTHON  ·  SWIFT  ·  MCP</text>
-    <text x="585" y="280" fill="#E49B54" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">STIKI.ME</text>
-
-    <!-- Right side sculptural studio emblem -->
-    <g transform="translate(808, 34)">
-      <!-- Subtle outer coordinate frame -->
-      <rect x="0" y="0" width="336" height="252" rx="18" fill="#161925" fill-opacity="0.72" stroke="#30354A" stroke-width="1"/>
-      <text x="20" y="26" fill="#6B6B76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.4">STUDIO LAB · 06 WORKS</text>
-      <circle cx="304" cy="22" r="3.5" fill="#E49B54"/>
-      <circle cx="316" cy="22" r="3.5" fill="#49C6E5"/>
-
-      <!-- Club visual rings (Noctiluca) -->
-      <circle cx="106" cy="116" r="56" fill="none" stroke="url(#ringGrad)" stroke-width="1.5" opacity="0.9"/>
-      <circle cx="106" cy="116" r="38" fill="none" stroke="#6F7BF7" stroke-width="1.2" opacity="0.55"/>
-      <circle cx="106" cy="116" r="20" fill="none" stroke="#E49B54" stroke-width="1.4" opacity="0.8"/>
-      <circle cx="106" cy="116" r="4.5" fill="#F5F2EB"/>
-
-      <!-- Floating glass UI cards (Benthic + Agon) -->
-      <rect x="190" y="54" width="122" height="58" rx="10" fill="#0C0D11" fill-opacity="0.78" stroke="#30354A" stroke-width="1"/>
-      <rect x="204" y="68" width="44" height="7" rx="3.5" fill="#E49B54" opacity="0.9"/>
-      <rect x="204" y="83" width="90" height="5" rx="2.5" fill="#6B6B76" opacity="0.55"/>
-      <rect x="204" y="94" width="66" height="5" rx="2.5" fill="#6B6B76" opacity="0.35"/>
-
-      <rect x="190" y="124" width="122" height="44" rx="10" fill="#0C0D11" fill-opacity="0.78" stroke="#30354A" stroke-width="1"/>
-      <circle cx="209" cy="146" r="7" fill="#49C6E5" opacity="0.85"/>
-      <circle cx="229" cy="146" r="7" fill="#F06449" opacity="0.85"/>
-      <circle cx="249" cy="146" r="7" fill="#6F7BF7" opacity="0.85"/>
-      <rect x="268" y="142" width="30" height="8" rx="4" fill="#E49B54" opacity="0.75"/>
-
-      <!-- Synth waveform (Tymbal) -->
-      <path d="M 22 214 C 46 214, 52 184, 72 184 C 92 184, 98 236, 118 236 C 138 236, 146 190, 168 190 C 190 190, 198 228, 220 228 C 242 228, 250 198, 272 198 C 292 198, 298 214, 314 214"
-            fill="none" stroke="url(#waveGrad)" stroke-width="2.6" stroke-linecap="round"/>
-      <line x1="22" y1="214" x2="314" y2="214" stroke="#30354A" stroke-width="1" stroke-dasharray="3 4"/>
-    </g>
+    <!-- Quiet footer strip -->
+    <line x1="64" y1="210" x2="1136" y2="210" stroke="#f7f1ec" stroke-opacity="0.26" stroke-width="0.8"/>
+    <text x="64" y="234" fill="#9e8ea4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6">RUST · METAL · PYTHON · MCP</text>
+    <text x="1136" y="234" text-anchor="end" fill="#ecb182" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.8">STIKI.ME</text>
   </g>
 
-  <rect x="2" y="2" width="1196" height="316" rx="22" fill="none" stroke="#242733" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="1197" height="257" rx="20" fill="none" stroke="#2e273c" stroke-width="1.2"/>
 </svg>
