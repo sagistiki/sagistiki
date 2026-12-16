@@ -32,7 +32,7 @@
       <b>01 · <a href="https://github.com/sagistiki/agon">Agon</a></b>
       <br>
       <code>Rust</code> <code>Metal</code> <code>MCP</code>
-      <p>Play 14 native thinking games, collaborative Visual Novels with Hebrew RTL support, and your own Flash games with any AI model inside one macOS window.</p>
+      <p>Play 14 native thinking games, collaborative Visual Novels, and your own Flash games with any AI model inside one macOS window.</p>
       <a href="https://sagistiki.github.io/agon/"><b>Live Site</b></a> ·
       <a href="https://github.com/sagistiki/agon">Repository</a> ·
       <a href="https://github.com/sagistiki/agon/releases/latest">Latest</a>
