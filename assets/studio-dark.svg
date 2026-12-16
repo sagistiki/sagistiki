@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="daviki da coder creative software studio">
+  <defs>
+    <linearGradient id="skyBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14101b"/>
+      <stop offset="58%" stop-color="#352f48"/>
+      <stop offset="100%" stop-color="#14101b"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="14%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#627da2" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#627da2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRose" cx="76%" cy="32%" r="52%">
+      <stop offset="0%" stop-color="#ca7e8b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ca7e8b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPeach" cx="92%" cy="88%" r="56%">
+      <stop offset="0%" stop-color="#ecb182" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#ecb182" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="horizon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#627da2" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#627da2" stop-opacity="0.7"/>
+      <stop offset="68%" stop-color="#ca7e8b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ecb182" stop-opacity="0.9"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect x="1.5" y="1.5" width="1197" height="217" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <rect width="1200" height="220" fill="url(#skyBase)"/>
+    <rect width="1200" height="220" fill="url(#glowBlue)"/>
+    <rect width="1200" height="220" fill="url(#glowRose)"/>
+    <rect width="1200" height="220" fill="url(#glowPeach)"/>
+
+    <path d="M 640 220 C 780 142, 960 112, 1200 126" fill="none" stroke="url(#horizon)" stroke-width="1.2" opacity="0.55"/>
+    <path d="M 730 220 C 860 164, 1020 144, 1200 158" fill="none" stroke="url(#horizon)" stroke-width="1" opacity="0.32"/>
+
+    <text x="64" y="60" fill="#9e8ea4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" letter-spacing="2.4">CREATIVE SOFTWARE STUDIO</text>
+    <text x="62" y="132" fill="#f7f1ec" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.8">daviki da coder</text>
+    <text x="64" y="174" fill="#c3b5c4" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Native macOS instruments, code synths, live visuals, and AI playgrounds.</text>
+  </g>
+
+  <rect x="1.5" y="1.5" width="1197" height="217" rx="20" fill="none" stroke="#2e273c" stroke-width="1.2"/>
+</svg>
