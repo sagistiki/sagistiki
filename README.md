@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://stiki.me">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-      <img alt="daviki da coder creative software studio" src="assets/header-dark.svg" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+      <img alt="daviki da coder creative software studio" src="assets/banner-dark.svg" width="100%">
     </picture>
   </a>
 </p>
